@@ -1,13 +1,8 @@
 # Configure GitHub Dependabot
-# Please see the documentation for all configuration options:
-# https://help.github.com/github/administering-a-repository/configuration-options-for-dependency-updates
+# Only monitor GitHub Actions workflows; Gradle/dependency versions intentionally track upstream jqwik releases.
 
 version: 2
 updates:
-  - package-ecosystem: "gradle"
-    directory: "/"
-    schedule:
-      interval: "weekly"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
