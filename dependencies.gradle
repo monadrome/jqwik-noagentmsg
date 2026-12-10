@@ -44,8 +44,8 @@ ext {
 	kotlinxVersion = '1.11.0'
 	kotestVersion = '5.9.1'
 	jspecifyVersion = '1.0.0'
-	moduleName = 'net.jqwik'
-	jqwikVersion = '1.10.2'
+	moduleName = 'io.github.monadrome'
+	jqwikVersion = '1.10.2-noagentmsg'
 	isSnapshotRelease = isSnapshotRelease(jqwikVersion)
 	showStandardStreams = showStandardStreams()
 	javaTargetVersion = javaTargetVersion()

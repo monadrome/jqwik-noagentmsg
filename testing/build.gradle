@@ -3,7 +3,7 @@ plugins {
 	id 'jqwik.module-configuration'
 }
 
-description = "Jqwik Testing support module"
+description = "Unofficial redistribution of jqwik 1.10.2 (Testing support module) with runtime coding-agent stdout output removed; licensed under EPL-2.0."
 
 jar {
 	archiveBaseName.set('jqwik-testing')
@@ -20,14 +20,14 @@ task publishTestingJavadoc(type: Javadoc) {
 publishing {
 	publications {
 		jqwikTesting(MavenPublication) {
-			groupId = 'net.jqwik'
+			groupId = 'io.github.monadrome'
 			artifactId = 'jqwik-testing'
 			from components.java
 			pom {
-				groupId = 'net.jqwik'
+				groupId = 'io.github.monadrome'
 				name = 'jqwik-testing'
 				description = project.description
-				url = 'https://jqwik.net/'
+				url = 'https://github.com/monadrome/jqwik-noagentmsg'
 				licenses {
 					license {
 						name = 'Eclipse Public License - v 2.0'
@@ -42,9 +42,9 @@ publishing {
 					}
 				}
 				scm {
-					connection = 'scm:git:git://github.com/jqwik-team/jqwik.git'
-					developerConnection = 'scm:git:git://github.com/jqwik-team/jqwik.git'
-					url = 'https://github.com/jqwik-team/jqwik'
+					connection = 'scm:git:git://github.com/monadrome/jqwik-noagentmsg.git'
+					developerConnection = 'scm:git:git://github.com/monadrome/jqwik-noagentmsg.git'
+					url = 'https://github.com/monadrome/jqwik-noagentmsg'
 				}
 			}
 		}

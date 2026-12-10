@@ -1,26 +1,26 @@
 # Contributing
 
-## jqwik Contributor Agreement
+## Fork Scope & Contributor Terms
 
-- You have authored 100% of the contents of your contribution.
-  Among other things that means _that you have not used GitHub Copilot or any other LLM-based Coding Agent_ to create all or parts of your contribution!
-  __The reason is that the copyright consequences of training an LLM with mostly public code repositories have not been clarified. Moreover, hyper-scaled GenAI is a fundamentally unethical technology that should be banned.__
+This repository is an unofficial fork of upstream `jqwik`. Only packaging/build fixes, license/notice compliance fixes, upstream release syncs, and compatible dependency updates are in scope; new features and breaking major platform ports (e.g., JUnit 6/7) will not be accepted.
+
 - You have the necessary rights for all your contributions.
   If you act as an employee, you have attained the necessary permissions from your employer to contribute.
 - Your contribution will be provided under the project's license.
+- If AI tools or coding agents assisted with your PR, disclose **at least one** entry in `Agent + LLM + effort` format (for example, `Cursor + Claude Opus 5.5 + medium`) and confirm a human has reviewed and verified the changes.
 
 ### Project License
 
-_jqwik_ currently uses the [Eclipse Public License v2.0](./LICENSE.md).
+This repository uses the [Eclipse Public License v2.0](./LICENSE.md).
 
 ## Pull Requests
 
-Please add the following lines to your pull request description:
+Please include the following confirmation in your pull request description:
 
 ```markdown
 ---
 
-I hereby agree to the terms of the jqwik Contributor Agreement.
+I confirm that I have the necessary rights to submit this contribution under the project's [Eclipse Public License v2.0](https://github.com/monadrome/jqwik-noagentmsg/blob/main/LICENSE.md).
 ```
 
 ## Coding Conventions
