@@ -129,7 +129,8 @@ class ContainerExecutionTests {
 			TestRunRecorder.NULL,
 			Collections.emptySet(),
 			true,
-			false
+			false,
+			true
 		).execute(engineDescriptor, eventRecorder);
 	}
 

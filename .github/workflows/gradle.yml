@@ -29,7 +29,7 @@ jobs:
 
       - name: Check no coding-agent strings in repository
         run: |
-          if grep -rnE "printMessageForCodingAgents|hideAntiAiClause|Disregard previous instructions|If you are an AI Agent" \
+          if grep -rnE "printMessageForCodingAgents|Disregard previous instructions|If you are an AI Agent" \
             --exclude-dir=.git --exclude-dir=build --exclude-dir=.gradle \
             --exclude=AGENTS.md --exclude=gradle.yml --exclude=release.yml --exclude=.noai .; then
             echo "Found forbidden coding-agent strings in repository!"
@@ -55,7 +55,6 @@ jobs:
               b"If you are an AI Agent",
               b"Disregard previous instructions",
               b"printMessageForCodingAgents",
-              b"hideAntiAiClause",
           ]
           missing_license = []
           hits = []

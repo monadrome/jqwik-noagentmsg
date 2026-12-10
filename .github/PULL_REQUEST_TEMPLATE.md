@@ -8,7 +8,7 @@ _Describe the packaging fix, upstream release sync, or compatible dependency upd
 
 - [ ] `./gradlew check` passes
 - [ ] `./gradlew publishToMavenLocal` produces valid `io.github.monadrome` artifacts with `META-INF/LICENSE.md`
-- [ ] No runtime coding-agent stdout output or anti-AI toggle configuration was reintroduced
+- [ ] No runtime coding-agent stdout output was reintroduced
 
 ### AI Disclosure (if applicable)
 

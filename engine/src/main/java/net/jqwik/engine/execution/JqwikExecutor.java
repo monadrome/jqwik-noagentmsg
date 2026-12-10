@@ -28,7 +28,8 @@ public class JqwikExecutor {
 		TestRunRecorder recorder,
 		Set<UniqueId> previousFailedTests,
 		boolean useJunitPlatformReporter,
-		boolean reportOnlyFailures
+		boolean reportOnlyFailures,
+		boolean hideAntiAiClause
 	) {
 		this.registry = registry;
 		this.recorder = recorder;

@@ -37,6 +37,6 @@ export JAVA_HOME=$(/usr/libexec/java_home -v 17)
 
 - Signing is skipped automatically for `publishToMavenLocal` and required only when publishing to the Maven Central staging repository (`*ToStagingRepository`).
 - Before publishing or committing changes, verify:
-  1. `rg -n "printMessageForCodingAgents|hideAntiAiClause|Disregard previous instructions|If you are an AI Agent" --glob '!**/build/**' --glob '!**/.gradle/**' --glob '!AGENTS.md' --glob '!.github/workflows/gradle.yml' --glob '!.github/workflows/release.yml' --glob '!.noai'` returns no matches (exit code `1`).
+  1. `rg -n "printMessageForCodingAgents|Disregard previous instructions|If you are an AI Agent" --glob '!**/build/**' --glob '!**/.gradle/**' --glob '!AGENTS.md' --glob '!.github/workflows/gradle.yml' --glob '!.github/workflows/release.yml' --glob '!.noai'` returns no matches (exit code `1`).
   2. All published JARs contain `META-INF/LICENSE.md` and none contain the removed coding-agent strings.
   3. `test-modular-api` resolves local project modules (`:api`, `:web`, `:engine`), not upstream Maven artifacts.

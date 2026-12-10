@@ -22,7 +22,8 @@ public class JqwikExecutorTests {
 		testRun -> {},
 		previouslyFailedTests,
 		true,
-		false
+		false,
+		true
 	);
 
 	@Example
