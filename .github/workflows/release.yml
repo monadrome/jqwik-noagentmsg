@@ -28,7 +28,7 @@ jobs:
   publish:
     name: Verify, Sign, and Publish to Maven Central
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     permissions:
       contents: read
     steps:
@@ -36,7 +36,7 @@ jobs:
         env:
           RELEASE_TAG: ${{ inputs.tag }}
         run: |
-          if ! [[ "$RELEASE_TAG" =~ ^[0-9A-Za-z._+-]+$ ]]; then
+          if ! [[ "$RELEASE_TAG" =~ ^[0-9A-Za-z._-]+$ ]]; then
             echo "Invalid release tag format: $RELEASE_TAG"
             exit 1
           fi
@@ -194,6 +194,7 @@ jobs:
   create_release:
     name: Ensure GitHub Release Exists
     needs: publish
+    if: ${{ inputs.publishing_type == 'AUTOMATIC' }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
